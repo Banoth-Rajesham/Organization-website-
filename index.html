@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krupa Services - Premium AC & Water Purifier Solutions</title>
+    <meta name="description"
+        content="Krupa Services - Your trusted partner for AC installation, maintenance, and water purifier solutions. Official Blue Star service partner.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">krupa</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#contact" class="nav-btn">Get Started</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Premium comfort solutions for your home</h1>
+                <p>Experience excellence with our professional AC and water purifier installation, maintenance, and
+                    support services. Official Blue Star partner delivering quality you can trust.</p>
+                <div class="hero-btns">
+                    <a href="#services" class="btn-primary">Explore Services</a>
+                    <a href="#contact" class="btn-secondary">Book Now</a>
+                </div>
+            </div>
+            <div class="hero-illustration">
+                <svg class="hero-service-map" viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Service Routes -->
+                    <path class="route" d="M 80,200 Q 150,150 240,200" stroke="#2d5f3f" stroke-width="2.5" fill="none"
+                        opacity="0.3" stroke-dasharray="8 4" />
+                    <path class="route" d="M 240,200 Q 330,250 420,200" stroke="#2d5f3f" stroke-width="2.5" fill="none"
+                        opacity="0.3" stroke-dasharray="8 4" />
+                    <path class="route" d="M 240,200 Q 280,290 340,340" stroke="#2d5f3f" stroke-width="2.5" fill="none"
+                        opacity="0.3" stroke-dasharray="8 4" />
+                    <path class="route" d="M 80,200 Q 120,290 180,340" stroke="#2d5f3f" stroke-width="2.5" fill="none"
+                        opacity="0.3" stroke-dasharray="8 4" />
+
+                    <!-- Location Markers -->
+                    <g class="location-marker">
+                        <circle cx="80" cy="200" r="20" fill="#2d5f3f" />
+                        <text x="80" y="175" text-anchor="middle" fill="#1a1a1a" font-size="12"
+                            font-weight="700">Office</text>
+                        <text x="80" y="235" text-anchor="middle" fill="#555" font-size="10">LB Nagar</text>
+                        <text x="80" y="248" text-anchor="middle" fill="#666" font-size="9">500074</text>
+                    </g>
+
+                    <g class="location-marker">
+                        <circle cx="240" cy="200" r="16" fill="#4a8c5e" />
+                        <text x="240" y="178" text-anchor="middle" fill="#1a1a1a" font-size="11"
+                            font-weight="600">Vanasthalipuram</text>
+                        <text x="240" y="230" text-anchor="middle" fill="#666" font-size="9">500070</text>
+                    </g>
+
+                    <g class="location-marker">
+                        <circle cx="420" cy="200" r="16" fill="#4a8c5e" />
+                        <text x="420" y="178" text-anchor="middle" fill="#1a1a1a" font-size="11"
+                            font-weight="600">Nagole</text>
+                        <text x="420" y="230" text-anchor="middle" fill="#666" font-size="9">500068</text>
+                    </g>
+
+                    <g class="location-marker">
+                        <circle cx="340" cy="340" r="16" fill="#4a8c5e" />
+                        <text x="340" y="318" text-anchor="middle" fill="#1a1a1a" font-size="11" font-weight="600">P.
+                            Amberpet</text>
+                        <text x="340" y="370" text-anchor="middle" fill="#666" font-size="9">501505</text>
+                    </g>
+
+                    <g class="location-marker">
+                        <circle cx="180" cy="340" r="16" fill="#4a8c5e" />
+                        <text x="180" y="318" text-anchor="middle" fill="#1a1a1a" font-size="11"
+                            font-weight="600">Turkayamjal</text>
+                        <text x="180" y="370" text-anchor="middle" fill="#666" font-size="9">501511</text>
+                    </g>
+
+                    <!-- Animated Service Vehicles -->
+                    <g class="service-vehicle">
+                        <circle cx="0" cy="0" r="7" fill="#f5b335" />
+                        <text x="0" y="-14" text-anchor="middle" font-size="18">🚐</text>
+                        <animateMotion dur="7s" repeatCount="indefinite">
+                            <mpath href="#heroRoute1" />
+                        </animateMotion>
+                    </g>
+
+                    <g class="service-vehicle">
+                        <circle cx="0" cy="0" r="7" fill="#f5b335" />
+                        <text x="0" y="-14" text-anchor="middle" font-size="18">🚐</text>
+                        <animateMotion dur="9s" repeatCount="indefinite" begin="2s">
+                            <mpath href="#heroRoute2" />
+                        </animateMotion>
+                    </g>
+
+                    <g class="service-vehicle">
+                        <circle cx="0" cy="0" r="7" fill="#f5b335" />
+                        <text x="0" y="-14" text-anchor="middle" font-size="18">🏍️</text>
+                        <animateMotion dur="6s" repeatCount="indefinite" begin="4s">
+                            <mpath href="#heroRoute3" />
+                        </animateMotion>
+                    </g>
+
+                    <!-- Hidden paths for animation -->
+                    <defs>
+                        <path id="heroRoute1"
+                            d="M 80,200 Q 150,150 240,200 Q 330,250 420,200 Q 330,250 240,200 Q 150,150 80,200" />
+                        <path id="heroRoute2"
+                            d="M 240,200 Q 280,290 340,340 Q 280,290 240,200 Q 120,290 180,340 Q 120,290 80,200 Q 150,150 240,200" />
+                        <path id="heroRoute3"
+                            d="M 80,200 Q 120,290 180,340 Q 120,290 80,200 Q 150,150 240,200 Q 330,250 420,200 Q 330,250 240,200 Q 150,150 80,200" />
+                    </defs>
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">45+</div>
+                    <div class="stat-label">Expert Technicians</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">Installations</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">8+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Your Comfort Advantage -->
+    <section class="advantage-section">
+        <div class="container">
+            <div class="advantage-content">
+                <h2>Your home comfort advantage</h2>
+                <p>From expert installations to ongoing maintenance, we simplify everything so you can focus on enjoying
+                    a comfortable home.</p>
+                <a href="#services" class="link-arrow">See how it works →</a>
+            </div>
+            <div class="advantage-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="8" fill="#E8F5E9" />
+                            <path d="M20 12L28 20L20 28L12 20L20 12Z" fill="#4CAF50" />
+                        </svg>
+                    </div>
+                    <h3>Expert installation</h3>
+                    <p>Certified technicians ensure perfect setup for optimal performance</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="8" fill="#E3F2FD" />
+                            <circle cx="20" cy="20" r="8" fill="#2196F3" />
+                        </svg>
+                    </div>
+                    <h3>Reliable service</h3>
+                    <p>Prompt maintenance and support whenever you need it</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="8" fill="#FFF3E0" />
+                            <rect x="12" y="12" width="16" height="16" rx="2" fill="#FF9800" />
+                        </svg>
+                    </div>
+                    <h3>Clear pricing</h3>
+                    <p>Transparent costs with no hidden charges</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="8" fill="#F3E5F5" />
+                            <path d="M15 20L18 23L25 16" stroke="#9C27B0" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>Long-term value</h3>
+                    <p>Quality products and services that last for years</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="8" fill="#FCE4EC" />
+                            <circle cx="20" cy="15" r="3" fill="#E91E63" />
+                            <path d="M14 25C14 22 16.5 20 20 20C23.5 20 26 22 26 25" stroke="#E91E63"
+                                stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>Trained professionals</h3>
+                    <p>Our team is certified and continuously trained</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="8" fill="#E0F2F1" />
+                            <path d="M20 12V28M12 20H28" stroke="#009688" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>Stress-free experience</h3>
+                    <p>We handle all the details so you don't have to</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discover Our Services -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Discover our premium services</h2>
+                <p>Explore comprehensive solutions designed to keep your home comfortable and healthy</p>
+            </div>
+            <div class="services-showcase">
+                <div class="service-showcase-card">
+                    <div class="service-image">
+                        <div class="service-badge">Premium</div>
+                        <div class="placeholder-image ac-image"></div>
+                    </div>
+                    <div class="service-details">
+                        <h3>Air Conditioner Solutions</h3>
+                        <div class="service-features">
+                            <span class="feature-tag">❄️ Installation</span>
+                            <span class="feature-tag">🔧 Maintenance</span>
+                            <span class="feature-tag">⚡ Repair</span>
+                        </div>
+                        <p class="service-price">Starting from ₹2,999</p>
+                        <a href="#contact" class="service-link">Learn more →</a>
+                    </div>
+                </div>
+                <div class="service-showcase-card">
+                    <div class="service-image">
+                        <div class="service-badge">Essential</div>
+                        <div class="placeholder-image purifier-image"></div>
+                    </div>
+                    <div class="service-details">
+                        <h3>Water Purifier Services</h3>
+                        <div class="service-features">
+                            <span class="feature-tag">💧 Installation</span>
+                            <span class="feature-tag">🔄 Filter Change</span>
+                            <span class="feature-tag">🛠️ Service</span>
+                        </div>
+                        <p class="service-price">Starting from ₹1,499</p>
+                        <a href="#contact" class="service-link">Learn more →</a>
+                    </div>
+                </div>
+                <div class="service-showcase-card">
+                    <div class="service-image">
+                        <div class="service-badge">Popular</div>
+                        <div class="placeholder-image maintenance-image"></div>
+                    </div>
+                    <div class="service-details">
+                        <h3>Annual Maintenance Plans</h3>
+                        <div class="service-features">
+                            <span class="feature-tag">📅 Scheduled</span>
+                            <span class="feature-tag">💯 Priority</span>
+                            <span class="feature-tag">💰 Save 20%</span>
+                        </div>
+                        <p class="service-price">Starting from ₹4,999/year</p>
+                        <a href="#contact" class="service-link">Learn more →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <h2>Get started in just a few steps</h2>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Book a service</h3>
+                    <p>Contact us via phone or website to schedule your service</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Expert consultation</h3>
+                    <p>Our team assesses your needs and provides recommendations</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Professional service</h3>
+                    <p>Certified technicians complete the work with precision</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="about-badge">Official Blue Star Partner</span>
+                    <h2>Trusted by homeowners, proven by results</h2>
+                    <p>From our beginnings as Ratnapriya Enterprises in 2017 to becoming Krupa Services, we've built a
+                        reputation for excellence in AC and water purifier solutions across Hyderabad.</p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <h4>Our Journey</h4>
+                            <p>Started in 2017 with water purifiers, expanded to AC services in 2024, and rebranded to
+                                Krupa Services in 2025 with Vision 2026.</p>
+                        </div>
+                        <div class="highlight-item">
+                            <h4>Our Team</h4>
+                            <p>45+ certified technicians, 6 CROs, 4 supervisors, and 2 managers dedicated to your
+                                comfort.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-card">
+                        <div class="card-header">
+                            <div class="partner-logo">⭐ Blue Star</div>
+                        </div>
+                        <div class="card-body">
+                            <div class="metric">
+                                <div class="metric-value">95%</div>
+                                <div class="metric-label">Customer Satisfaction</div>
+                            </div>
+                            <div class="service-coverage">
+                                <h4>Service Coverage</h4>
+                                <ul>
+                                    <li>✓ LB Nagar (500074)</li>
+                                    <li>✓ Vanasthalipuram (500070)</li>
+                                    <li>✓ Nagole (500068)</li>
+                                    <li>✓ Kharmanghat (500079)</li>
+                                    <li>✓ And 3+ more areas</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>krupa</h2>
+                    <p>Premium comfort solutions for your home</p>
+                    <p class="footer-tagline">Official Blue Star Service Partner</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#services">AC Installation</a></li>
+                        <li><a href="#services">Water Purifiers</a></li>
+                        <li><a href="#services">Maintenance</a></li>
+                        <li><a href="#services">Repairs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p>📧 krupaenterprises777@gmail.com</p>
+                    <p>📍 Hyderabad, Telangana</p>
+                    <p>📞 Available 7 days a week</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Krupa Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
